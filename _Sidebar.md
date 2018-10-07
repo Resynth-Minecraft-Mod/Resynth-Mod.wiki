@@ -15,6 +15,8 @@ Getting the Finished Product (WIP)
 
 Configuration Settings (WIP)
 
+Crafting Recipes (WIP)
+
 ***
 
 [Organic Ore](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Organic-Ore)
