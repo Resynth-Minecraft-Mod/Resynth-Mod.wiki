@@ -27,6 +27,6 @@ Mineral Crystal (WIP)
 
 ***
 
-[Resynth Website](https://resynth-minecraft-mod.github.io)
+[Resynth-minecraft-mod.github.io](https://resynth-minecraft-mod.github.io)
 
-[CurseForge](https://minecraft.curseforge.com/projects/resynth)
+[CurseForge.com](https://minecraft.curseforge.com/projects/resynth)
