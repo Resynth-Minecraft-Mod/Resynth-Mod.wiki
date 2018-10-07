@@ -3,7 +3,7 @@
 Plants and Plant Types (WIP)
 * Metallic (WIP)
 * Crystalline (WIP)
-* Biochemical
+* Biochemical (WIP)
 
 [Mineral Rock](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Rock)
 
