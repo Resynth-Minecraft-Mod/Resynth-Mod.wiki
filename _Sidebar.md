@@ -3,7 +3,7 @@ Plants and Plant Types (WIP)<br>
 [Mineral Rock](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Rock)<br>
 [Mineral Soil](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Soil)<br>
 Getting Seeds (WIP)<br>
-Getting the Finished Product (resource)<br>
+Getting the Finished Product (WIP)<br>
 
 ***
 
