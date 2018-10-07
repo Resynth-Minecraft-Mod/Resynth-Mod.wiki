@@ -1,1 +1,6 @@
-Welcome to the Resynth wiki!
+# Welcome to the Resynth wiki!
+
+In case you weren't aware, Resynth is a Minecraft mod that enables the player
+to obtain mob/mineable resources through plants.
+
+This wiki contains detailed information about the mod, its contents and mechanics.
