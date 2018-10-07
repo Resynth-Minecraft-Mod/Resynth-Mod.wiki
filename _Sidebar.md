@@ -19,7 +19,7 @@ Configuration Settings (WIP)
 
 [Organic Ore](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Organic-Ore)
 
-Straw (WIP)
+[Straw](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Straw)
 
 Mineral Rocks (WIP)
 
