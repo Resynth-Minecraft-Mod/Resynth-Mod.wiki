@@ -23,7 +23,7 @@ Crafting Recipes (WIP)
 
 [Straw](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Straw)
 
-Mineral Rocks (WIP)
+[Mineral Rocks](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Rocks)
 
 Mineral Crystal (WIP)
 
