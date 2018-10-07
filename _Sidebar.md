@@ -5,7 +5,7 @@ Plants and Plant Types (WIP)
 * Crystalline (WIP)
 * Biochemical (WIP)
 
-[Mineral Stone](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Rock)
+[Mineral Stone](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Stone)
 
 [Mineral Soil](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Soil)
 
