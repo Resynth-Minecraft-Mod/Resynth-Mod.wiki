@@ -11,7 +11,7 @@ Configuration Settings (WIP)<br>
 Organic Ore (WIP)<br>
 Straw (WIP)<br>
 Mineral Rocks (WIP)<br>
-Mineral Crystal(WIP)<br>
+Mineral Crystal (WIP)<br>
 ***
 
 [Resynth Website](https://resynth-minecraft-mod.github.io)<br>
