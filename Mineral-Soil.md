@@ -12,6 +12,9 @@ of 1.0% and can only be increased by right clicking the block with either Minera
 The Mineral Content Level affects how fast the plant on top the block grows. Plants will grow **extremely slowly**
 with low Mineral Content Levels (below 25%).
 
+When broken, the Mineral Soil block is dropped along with the amount of Mineral Rocks added to the block. **With some
+configuration settings you may lose 1 Mineral Rock when breaking the block.**
+
 ## The specifics of how the mineral content level affects plant growth
 
 The Mineral Content Level can be thought of as the chance of a random tick actually having an effect. i.e. a plant with a  Mineral Content Level of 1% will only grow in every 100 random ticks (1% of the time) and a plant with a Mineral Content Level of 50% will grow roughly every second random tick (50% of the time). **The above is only partly true! This value is only partly responsible for plant growth times.** All plants have their own specific growth chance that will only be determined (to be true or false based on the plants specific growth chance) afterwards **IF** Mineral Content chance determination allows the plant to grow.
