@@ -25,7 +25,7 @@ Crafting Recipes (WIP)
 
 [Mineral Rocks](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Rocks)
 
-Mineral Crystal (WIP)
+[Mineral Crystal](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Crystal)
 
 ***
 
