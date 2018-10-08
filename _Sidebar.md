@@ -27,6 +27,8 @@ Crafting Recipes (WIP)
 
 [Mineral Crystal](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Crystal)
 
+Dense Mineral Rock (WIP)
+
 ***
 
 [Resynth-minecraft-mod.github.io](https://resynth-minecraft-mod.github.io)
