@@ -5,6 +5,8 @@ Resynth was designed from the ground up to be as configurable as possible - givi
 
 Given this design, Resynth comes with a ton of configuration settings, so here's a list of them and how to use them.
 
+**_A note about configuration settings for chance: The value for chance config settings is the percentage chance that it will happen from 0.0% to 100.0% - decimals are accepted._**
+
 ### Ore Gen
 First off, Resynth allows changing the following ore generation settings
 * Minimum and maximum height
@@ -28,3 +30,20 @@ Resynth provides a few quick settings that affect all plants which include
 * Disabling plant growth (Effectively disables the mod)
 * Disabling obtaining seeds from mining/blowing up ores
 * Disabling obtaining seeds though plant produce
+
+### Crystalline Plants 
+The following is a list of settings that each crystalline plant has
+* Enable/Disable bonemeal
+* Enable/Disable seeds dropping from ore
+* Enable/Disable seeds dropping from plant produce
+* The chance the plant will grow on a random tick
+* The chance of seeds dropping from ore
+* The chance of seeds dropping from produce
+
+### Metallic Plants
+* Enable/Disable bonemeal
+* Enable/Disable seeds dropping from ore
+* Enable/Disable seeds dropping from plant produce
+* The chance the plant will grow on a random tick
+* The chance of seeds dropping from ore when blown up
+* The chance of seeds dropping from produce when blown up
