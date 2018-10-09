@@ -11,7 +11,7 @@ Plants and Plant Types (WIP)
 
 Getting Seeds (WIP)
 
-Getting the Finished Product (WIP)
+[Getting the Final Product](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Getting-The-Final-Product)
 
 [Configuration Settings](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Configuration-Settings)
 
