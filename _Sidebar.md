@@ -13,7 +13,7 @@ Getting Seeds (WIP)
 
 Getting the Finished Product (WIP)
 
-Configuration Settings (WIP)
+[Configuration Settings](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Configuration-Settings)
 
 Crafting Recipes (WIP)
 
