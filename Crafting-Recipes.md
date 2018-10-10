@@ -7,6 +7,7 @@
 ### Mineral Soil
 The block can also be made by right clicking dirt with a Mineral Crystal.
 <b>I'm considering removing this recipe</b>
+
 ![](https://github.com/Resynth-Minecraft-Mod/online-resources/blob/master/recipe_soil.png)
 
 ### Mineral Crystal
