@@ -15,7 +15,7 @@ Getting Seeds (WIP)
 
 [Configuration Settings](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Configuration-Settings)
 
-Crafting Recipes (WIP)
+[Crafting Recipes](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Crafting-Recipes)
 
 ***
 
