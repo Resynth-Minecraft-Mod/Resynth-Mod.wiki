@@ -3,7 +3,7 @@
 [Plants and Plant Types](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Plants-and-Plant-Types)
 * [Metallic](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Metallic)
 * [Crystalline](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Crystalline-Plants)
-* Biochemical (WIP)
+* [Biochemical](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Biochemical-Plants)
 
 [Mineral Stone](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Stone)
 
