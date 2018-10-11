@@ -1,7 +1,7 @@
 [Home](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki)
 
 [Plants and Plant Types](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Plants-and-Plant-Types)
-* Metallic (WIP)
+* [Metallic](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Metallic)
 * Crystalline (WIP)
 * Biochemical (WIP)
 
