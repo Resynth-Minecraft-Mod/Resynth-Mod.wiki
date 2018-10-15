@@ -6,6 +6,7 @@ Crystalline plants are one of three different resynth plants. They act similar t
 See Getting Seeds for more information on obtaining seeds for this plant type.
 
 ### The follow is a complete list of crystalline plant types
+* Mineral
 * Diamond
 * Redstone
 * Glowstone
