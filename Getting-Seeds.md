@@ -24,3 +24,12 @@ Seeds for metallic plants will sometimes drop when you blow up the ore block wit
 
 ### Getting seeds from the produce
 The produce for metallic plants (called organic ore) can also be blown up for a <b>Smaller</b> chance at getting seeds. <b>This method also incurs a loss</b>
+
+## Biochemical Plants
+Biochemical plants grow resources that drop from mobs.
+
+### Getting seeds from the mob
+Seeds for biochemical plants will sometimes drop when you kill a mob that drops seeds. The seeds are dropped by the same mob that drops the resource (e.g. leather seeds and leather both come from cows). See the Biochemical Plant type for a list of biochemical plants and the mobs that drop their seeds.
+
+### Getting seeds from the produce
+The produce for biochemical plants (called bulbs) can be right clicked, to throw the item, which with sometimes turn into the seeds. <b>This method incurs a loss</b>
