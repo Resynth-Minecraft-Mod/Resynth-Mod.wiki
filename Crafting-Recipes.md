@@ -2,7 +2,7 @@
 ## All the crafting recipes in Resynth
 
 ### Dense Mineral Rock
-![](https://github.com/Resynth-Minecraft-Mod/online-resources/blob/master/recipe_dense_rock.png)
+![](https://github.com/Resynth-Minecraft-Mod/online-resources/blob/master/recipes/recipe_dense_rock.png)
 
 ### Mineral Soil
 The block can also be made by right clicking dirt with a Mineral Crystal.
