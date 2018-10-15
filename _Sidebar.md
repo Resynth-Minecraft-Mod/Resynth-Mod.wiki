@@ -23,7 +23,7 @@
 
 [Straw](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Straw)
 
-[Bulb]()
+[Bulb](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Bulb)
 
 [Mineral Rocks](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Rocks)
 
