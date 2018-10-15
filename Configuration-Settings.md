@@ -47,3 +47,11 @@ The following is a list of settings that each crystalline plant has
 * The chance the plant will grow on a random tick
 * The chance of seeds dropping from ore when blown up
 * The chance of seeds dropping from produce when blown up
+
+### Biochemical Plants
+* Enable/Disable bonemeal
+* Enable/Disable seeds dropping from the mob
+* Enable/Disable seeds dropping from plant produce
+* The chance the plant will grow on a random tick
+* The chance of seeds dropping from the mob when killed
+* The chance of seeds dropping from produce when thown
