@@ -15,6 +15,8 @@
 
 [Configuration Settings](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Configuration-Settings)
 
+[Mystical Seed Pod](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mystical-Seed-Pod)
+
 [Crafting Recipes](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Crafting-Recipes)
 
 ***
