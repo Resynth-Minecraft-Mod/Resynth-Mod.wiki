@@ -33,6 +33,8 @@
 
 [Dense Mineral Rock](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Dense-Mineral-Rock)
 
+[Supported Mods]()
+
 ***
 
 [Resynth-minecraft-mod.github.io](https://resynth-minecraft-mod.github.io)
