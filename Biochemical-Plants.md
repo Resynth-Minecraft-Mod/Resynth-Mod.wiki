@@ -7,7 +7,7 @@ Biochemical plants seeds are dropped by the same mobs that produce the resource 
 
 See Getting Seeds for more information on obtaining seeds for this plant type.
 
-### The follow is a complete list of crystalline plant types
+### The follow is a complete list of biochemical plant types
 * Ender Pearl - From Endermen
 * Gunpowder - From Creepers
 * Blaze - From Blaze
