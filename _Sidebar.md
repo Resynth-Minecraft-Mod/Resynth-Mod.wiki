@@ -19,6 +19,8 @@
 
 [Crafting Recipes](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Crafting-Recipes)
 
+[Supported Mods](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Supported-Mods)
+
 ***
 
 [Organic Ore](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Organic-Ore)
@@ -32,8 +34,6 @@
 [Mineral Crystal](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Crystal)
 
 [Dense Mineral Rock](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Dense-Mineral-Rock)
-
-[Supported Mods]()
 
 ***
 
