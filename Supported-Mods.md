@@ -13,6 +13,16 @@ When a supported mod is installed alongside Resynth, Resynth will add new plants
 * **Tinkers' Construct** (From version 1.2.1)
 * * Cobalt
 * * Ardite
+* **Thermal Foundation** (From version 1.2.2)
 
-## Planned Mods to Support
-* **Thermal Foundation Mods** (expected 1.2.2)
+**As long as Thermal Foundation is installed along side Resynth, the below plants should work for other mods with ore dictionary such as Industrial Craft 2 and Immersive Engineering. Although the seeds can only be obtained from Thermal Foundation ores.**
+
+* * Copper
+* * Tin
+* * Silver
+* * Mana Infused
+* * Platinum
+* * Aluminium
+* * Nickel
+* * Iridium
+* * Lead
