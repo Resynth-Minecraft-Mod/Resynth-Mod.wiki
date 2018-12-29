@@ -8,3 +8,20 @@ See Getting Seeds for more information on obtaining seeds for this plant type.
 ### The follow is a complete list of metallic plant types
 * Iron
 * Gold
+
+### Supported Mods:
+
+#### Tinkers' Construct
+* Cobalt
+* Ardite
+
+#### Thermal Foundation
+* Copper
+* Tin
+* Silver
+* Nickel
+* Iridium
+* Aluminium
+* Platinum
+* Mana Infused Ore
+* Lead
