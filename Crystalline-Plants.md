@@ -14,3 +14,11 @@ See Getting Seeds for more information on obtaining seeds for this plant type.
 * Coal
 * Emerald
 * Nether Quartz
+
+### Supported Mods:
+
+#### Applied Energistics 2
+* Certus Quartz Ore
+
+#### Forestry
+* Apatite Ore
