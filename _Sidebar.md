@@ -37,6 +37,6 @@
 
 ***
 
-[Resynth-minecraft-mod.github.io](https://resynth-minecraft-mod.github.io)
+[Resynth-Website | Growable Ores, Mob Drops and Resources](https://resynth-minecraft-mod.github.io)
 
 [CurseForge.com](https://minecraft.curseforge.com/projects/resynth)
