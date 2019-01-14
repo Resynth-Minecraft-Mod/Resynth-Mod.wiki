@@ -25,7 +25,7 @@
 
 [Organic Ore](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Organic-Ore)
 
-[Shard](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Straw)
+[Shard](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Shards)
 
 [Bulb](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Bulb)
 
