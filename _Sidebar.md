@@ -5,6 +5,8 @@
 * [Crystalline](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Crystalline-Plants)
 * [Biochemical](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Biochemical-Plants)
 
+[Mineral Hoe](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Hoe)
+
 [Mineral Stone](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Stone)
 
 [Mineral Soil](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Mineral-Soil)
