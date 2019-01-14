@@ -1,6 +1,8 @@
 # Getting Seeds
 ## A detailed list on all the ways to get seeds for the different plants
 
+**As of version 1.3.1, a sound effect plays when seeds are dropped by an ore/mob.**
+
 **A plant will only ever drop ONE seed.**
 
 Getting seeds is different depending on the plant type and the resource. There are two ways to get seeds for each type of plant. Either by mining/blowing up the ore block or kill mobs and by using the plants produce to get seeds.
