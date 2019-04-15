@@ -1,3 +1,14 @@
+
+***
+
+# **This is the old wiki!**
+This wiki is out of date, incomplete, not maintained
+and quite ugly. Here is the new wiki:
+https://resynth-minecraft-mod.github.io/pages/wiki/home.html
+
+***
+
+
 # Plants and Plant Types
 ## Information on the three different Resynth plant types
 Resynth adds three different plants to grow the different types of resources. **Resynth plants don't require water to grow.**
