@@ -1,3 +1,13 @@
+
+***
+
+# **This is the old wiki!**
+This wiki is out of date, incomplete, not maintained
+and quite ugly. Here is the new wiki:
+https://resynth-minecraft-mod.github.io/pages/wiki/home.html
+
+***
+
 # Configuration Settings
 ## A list of configuration settings, what they do and how they work
 
