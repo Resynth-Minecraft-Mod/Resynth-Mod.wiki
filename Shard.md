@@ -1,3 +1,13 @@
+
+***
+
+# **This is the old wiki!**
+This wiki is out of date, incomplete, not maintained
+and quite ugly. Here is the new wiki:
+https://resynth-minecraft-mod.github.io/pages/wiki/home.html
+
+***
+
 # Shard
 ### The produce from Crystalline type plants.
 ### Called "Straw" before the 1.3.1 update.
