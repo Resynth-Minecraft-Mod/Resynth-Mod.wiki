@@ -1,3 +1,13 @@
+
+***
+
+# **This is the old wiki!**
+This wiki is out of date, incomplete, not maintained
+and quite ugly. Here is the new wiki:
+https://resynth-minecraft-mod.github.io/pages/wiki/home.html
+
+***
+
 # Supported Mods
 ## A list of independent mods that Resynth supports.
 From **version 1.2.1** and onwards, Resynth adds support for a few resources and ores from other mods.
