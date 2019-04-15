@@ -1,3 +1,5 @@
+**The New Wiki:** https://resynth-minecraft-mod.github.io/pages/wiki/home.html
+
 [Home](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki)
 
 [Plants and Plant Types](https://github.com/Resynth-Minecraft-Mod/Resynth-Mod/wiki/Plants-and-Plant-Types)
